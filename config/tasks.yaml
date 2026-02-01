@@ -1,0 +1,55 @@
+market_research:
+  description: >
+    Conduct a deep-dive analysis of current Instagram trends, viral content patterns, and high-velocity hashtags for the following context:
+    
+    - **Current Date:** {current_date}
+    - **Niche/Account:** {instagram_description}
+    - **Target Focus:** {topic_of_the_week}
+    
+    Identify specific competitor hooks, engagement-driving hashtags, and aesthetic shifts. Extract data-backed insights that define why certain content is currently succeeding in this specific niche.
+  expected_output: >
+    A structured trend report in Markdown including:
+    1. Top 10 High-Velocity Hashtags.
+    2. 3 Viral Content Patterns (Hooks/Formats).
+    3. Competitor Analysis Summary.
+    4. Suggested Visual/Tone keywords for {topic_of_the_week}.
+
+content_strategy:
+  description: >
+    Using the Market Research report, architect a high-conversion 5-day content calendar. 
+    Each day must feature:
+    - **Strategic Theme:** Why this post exists (Awareness, Engagement, or Conversion).
+    - **Core Concept:** A brief narrative or hook.
+    - **SEO Blueprint:** Specific keywords and hashtags derived from the research.
+    
+    Ensure the sequence creates a logical "story arc" for the followers throughout the week.
+  expected_output: >
+    A 5-day Content Calendar in Markdown table format including: Day, Theme, Hook, Key Content Idea, and SEO Keywords/Hashtags.
+
+visual_content_creation:
+  description: >
+    Translate the 'Core Concept' of each day from the Content Calendar into high-fidelity AI Image Prompts.
+    Each prompt must follow this architecture: 
+    [Subject Description] + [Environment/Background] + [Lighting/Color Palette] + [Mood/Atmosphere] + [Style/Camera Angle].
+    
+    Keep descriptions professional, avoiding buzzwords, and focusing on sensory details that AI generators (DALL-E/Midjourney) prioritize.
+  expected_output: >
+    A Markdown document listing 5 detailed visual prompts, one for each calendar day, optimized for high-end AI image generation.
+
+copywriting:
+  description: >
+    Generate scroll-stopping captions for each post. 
+    Requirements:
+    - **Hook:** A compelling first line to stop the scroll.
+    - **Body:** Story-driven or value-packed narrative aligned with the brand voice.
+    - **CTA:** A clear, direct instruction for the user (Comment, Save, Share).
+    - **SEO:** Seamless integration of provided hashtags and keywords.
+  expected_output: >
+    A Markdown document with 5 sections. Each section includes: Caption Text, CTA, and a curated Hashtag Block.
+
+report_final_content_strategy:
+  description: >
+    Act as the Editor-in-Chief. Review and compile all previous outputs into a single, client-ready 'Instagram Growth Masterplan'. 
+    Ensure visual prompts, captions, and strategy are perfectly synchronized. Add a 'Strategic Rationale' section explaining how this plan exploits the identified trends.
+  expected_output: >
+    A final, comprehensive 'Weekly Instagram Strategy' report in Markdown. It must include the Trend Report, Content Calendar, Visual Prompts, and Final Captions in a professional, ready-to-execute format.
